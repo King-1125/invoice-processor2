@@ -31,3 +31,7 @@ dist/
 # Temporary files
 *.tmp
 *.bak
+
+# 测试发票（文件名太长）
+test_invoices/
+*.pdf
