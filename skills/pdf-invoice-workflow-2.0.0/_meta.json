@@ -1,0 +1,16 @@
+{
+  "name": "pdf-invoice-workflow",
+  "version": "2.0.0",
+  "description": "PDF 发票自动处理工作流 - 批量解析、筛选、填写报销 Excel",
+  "author": "斯比 (Sibi)",
+  "created": "2026-03-19",
+  "main": "pdf_workflow.py",
+  "runtime": "python3",
+  "dependencies": [
+    "pdfplumber>=0.11.0",
+    "openpyxl>=3.1.0",
+    "python-dateutil>=2.8.0"
+  ],
+  "tags": ["发票", "报销", "PDF", "Excel", "自动化"],
+  "category": "productivity"
+}
